@@ -35,7 +35,7 @@ ${ev.opuesto ? `
 
     <div class="gracias-qrs">
       <figure>
-        <img src="${p}assets/qr/qr-whatsapp.svg" alt="Código QR para escribirle a TAMABA por WhatsApp" width="140" height="140" loading="lazy">
+        <img src="${p}assets/qr/qr-whatsapp-panel.svg" alt="Código QR para escribirle a TAMABA por WhatsApp" width="140" height="140" loading="lazy">
         <figcaption>¿Estás en la compu? Escaneá y guardá nuestro WhatsApp.</figcaption>
       </figure>
       <figure>

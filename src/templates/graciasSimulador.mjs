@@ -47,7 +47,7 @@ export function graciasSimulador({ site, dim }) {
 
     <div class="gracias-qrs">
       <figure>
-        <img src="${p}assets/qr/qr-whatsapp.svg" alt="Código QR para abrir una conversación de WhatsApp con TAMABA" width="140" height="140" loading="lazy">
+        <img src="${p}assets/qr/qr-whatsapp-panel.svg" alt="Código QR para abrir una conversación de WhatsApp con TAMABA" width="140" height="140" loading="lazy">
         <figcaption>¿Estás en la compu? Escaneá y escribinos por WhatsApp.</figcaption>
       </figure>
       <figure>
